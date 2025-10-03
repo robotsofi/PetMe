@@ -44,11 +44,12 @@
 </head>
 
 <body>
+  <!-- EDIT HERE: Many header edits made to get rid of logo underline and double underline -->
     <header id="header"
         class=" text-gray-400 bg-header-offwhite body-font flex flex-row items-center justify-center lg:justify-around">
         <div class="flex flex-row items-center md:flex-row md:items-center p-5" id="logo">
             <span class="mission-1 mission-dark"> Saving Lives </span>
-            <a class="logo-border" href="index.html">
+            <a class="logo-border remover" href="index.html">
                 <img class="rounded-full logo-size" src="./Assets/Images/logo.jpg" alt="logo" />
             </a>
             <span class="mission-2 mission-dark"> Saving Animals </span>
@@ -69,7 +70,7 @@
                 <ul
                     class="w-[100vw] h-1/2 lg:text-[18px] top-0 right-0 p-4 text-center space-y-8 lg:space-y-0 lg:space-x-3 lg:static lg:w-auto flex flex-col rounded-lg border border-gray-100 items-center lg:bg-transparent lg:border-0 lg:flex-row justify-center">
                     <li><a href="index.html"
-                            class="p-3 text-custom-heading font-bold hover:underline underline-offset-4 turn-red-hover navbar-item">Home</a>
+                            class="text-custom-heading font-bold hover:underline underline-offset-4 turn-red-hover navbar-item">Home</a>
                     </li>
 
                     <li><a
@@ -82,10 +83,10 @@
                     </li>
                     
                     <li><a href="blog.html"
-                            class="p-3 text-custom-heading font-bold hover:underline underline-offset-4 turn-red-hover navbar-item">Blogs</a>
+                            class="text-custom-heading font-bold hover:underline underline-offset-4 turn-red-hover navbar-item">Blogs</a>
                     </li>
                     <li><a href="donate.html"
-                            class="p-3 text-custom-heading font-bold hover:underline underline-offset-4 turn-red-hover navbar-item">Donate
+                            class="text-custom-heading font-bold hover:underline underline-offset-4 turn-red-hover navbar-item">Donate
                             Animals</a></li>
                     <li>
                         <a
@@ -94,7 +95,7 @@
                             >Support Us</a>
                     </li>
                     <li><a href="reportstary.html"
-                            class="p-3 text-custom-heading font-bold hover:underline underline-offset-4 turn-red-hover navbar-item">SOS
+                            class="text-custom-heading font-bold hover:underline underline-offset-4 turn-red-hover navbar-item">SOS
                             Report</a>
                     </li>
 
@@ -235,9 +236,9 @@
           class="flex flex-1 flex-col text-center sm:flex-row items-center justify-center space-x-3"
         >
           <div>
-            <a href="#top">
+            <a href="#top" class="remover">
               <img
-                class="rounded-full w-24 cursor-pointer"
+                class="rounded-full w-24 cursor-pointer hover:scale-110"
                 src="./Assets/Images/logo.jpg"
                 alt="logo"
               />
@@ -246,7 +247,7 @@
           <div>
             <div class="space-y-2">
               <h3 class="text-2xl">Adopt a pet</h3>
-              <div>Give life to an animal in need</div>
+              <div style="color:white">Give life to an animal in need</div>
             </div>
           </div>
         </div>
@@ -255,7 +256,7 @@
         <div class="md:flex flex-col hidden text-center items-center flex-1">
           <div class="space-y-2">
             <h3 class="text-2xl">Subscribe to our newsletter</h3>
-            <div class="text-md">
+            <div class="text-md" style="color:white">
               Get the latest news and updates delivered straight to your inbox.
             </div>
             <div class="text-center">
@@ -282,7 +283,7 @@
           <div class="text-2xl">Follow us on</div>
           <div class="flex mt-2 flex-row space-x-3 my-0">
             <div class="hover:scale-110 transition-all">
-              <a href="#" class="w-5 ml-3">
+              <a href="#" class="w-10 ml-3 mr-3">
                 <!-- Facebook icon -->
                 <svg
                   xmlns="http://www.w3.org/2000/svg"

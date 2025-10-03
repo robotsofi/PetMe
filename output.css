@@ -1597,10 +1597,11 @@ video {
   font-size: 1.25rem;
   line-height: 1.75rem;
 }
-
+/* EDIT HERE: CHANGED COLOR */
 .text-2xl {
   font-size: 1.5rem;
   line-height: 2rem;
+  color: white;
 }
 
 .text-sm {
@@ -2255,5 +2256,9 @@ video {
   
   border-radius:8px;
   
+}
+
+.no_underline {
+  text-decoration: none;
 }
 

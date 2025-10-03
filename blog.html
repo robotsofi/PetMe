@@ -27,17 +27,18 @@
 
 <body>
   <header
-    class="header text-gray-400 bg-header-offwhite body-font flex flex-row items-center justify-center xl:justify-around"
+    class="header text-gray-400 bg-header-offwhite body-font flex flex-row items-center justify-center lg:justify-around"
     id="header">
     <div class="flex flex-row items-center md:flex-row md:items-center p-2" id="logo">
       <span class="mission-1 mission-dark"> Saving Lives </span>
-      <a class="logo-border" href="index.html">
+      <!-- EDIT HERE: ADDED CLASS NAME REMOVER; this is a class in navbar.css that removes any other content after div  -->
+      <a class="logo-border remover" href="index.html">
         <img class="rounded-full logo-size" src="./Assets/Images/logo.jpg" alt="logo" />
       </a>
       <span class="mission-2 mission-dark"> Saving Animals </span>
     </div>
     <button data-collapse-toggle="navbar-default" type="button"
-      class="absolute top-7 right-4 sm:inline-flex sm:items-center p-2 xl:hidden focus:outline-none text_4"
+      class="absolute top-4 right-4 sm:inline-flex sm:items-center p-2 lg:hidden focus:outline-none text_4"
       aria-controls="navbar-default" aria-expanded="false" id="nav-button">
       <span class="sr-only">Open main menu</span>
       <svg class="w-6 h-6" aria-hidden="true" fill="currentColor" viewBox="0 0 20 20"
@@ -56,8 +57,9 @@
               class="text-custom-heading font-bold hover:underline underline-offset-4 turn-red-hover navbar-item">Home</a>
           </li>
           <li>
+            <!-- EDIT HERE: REMOVED A CLASS NAME;  xl:p-3 to remove double underline-->
             <a href="./index.html#meet"
-              class="xl:p-3 text-custom-heading font-bold hover:underline underline-offset-4 turn-red-hover navbar-item">Meet
+              class="text-custom-heading font-bold hover:underline underline-offset-4 turn-red-hover navbar-item">Meet
               Pets</a>
           </li>
           <li>
@@ -147,7 +149,7 @@
     <div class="flex p-5 justify-between">
       <div class="flex flex-1 flex-col text-center sm:flex-row items-center justify-center space-x-3">
         <div>
-          <img class="rounded-full w-24 cursor-pointer" src="./Assets/Images/logo.jpg" alt="logo"
+          <img class="rounded-full w-24 cursor-pointer hover:scale-110" src="./Assets/Images/logo.jpg" alt="logo"
             onclick="scrollToTop();" />
         </div>
         <div>
@@ -181,7 +183,9 @@
         <div class="text-2xl">Follow us on</div>
         <div class="flex mt-2 flex-row space-x-3 my-0">
           <div class="hover:scale-110 transition-all">
-            <a href="#" class="w-5 ml-3">
+            <!-- <a href="#" class="w-5 ml-3"> -->
+            <!-- EDIT HERE : CHANGED THE CLASS NAME IN ORDER TO GET RID OF UNDERLINE; from output.css;changed the margin of the button-->
+              <a href="#" class="w-10 ml-3 mr-3">
 
               <!-- Facebook icon -->
               <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" class="fill-white" viewBox="0 0 20 20">
